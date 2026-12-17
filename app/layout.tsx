@@ -11,8 +11,8 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "BoardUI Design System",
-  description: "Interactive BoardUI design system, components, blocks, and agentic interfaces",
+  title: "Zooba",
+  description: "Zooba AI Workspace — RAG Knowledge Base, Catalog, Orders & Support",
 };
 
 export default async function RootLayout({

@@ -110,7 +110,7 @@ export interface LanguageSwitcherProps {
 }
 
 /* ─── Scroll Area ──────────────────────────────────────────────────────────── */
-export interface ScrollAreaProps<T = any> {
+export interface ScrollAreaProps<T = unknown> {
   items: T[];
   renderItem: (item: T, index: number) => React.ReactNode;
   getItemKey?: (item: T, index: number) => string | number;
@@ -122,7 +122,7 @@ export interface ScrollAreaProps<T = any> {
   containerVariants?: Variants;
   itemVariants?: Variants;
   isItemAnimated?: (item: T, index: number) => boolean;
-  viewport?: any;
+  viewport?: HTMLMotionProps<"div">["viewport"];
   containerMotionProps?: HTMLMotionProps<"div">;
   itemMotionProps?: HTMLMotionProps<"div">;
 }
@@ -138,7 +138,7 @@ export type SearchStatus =
 export type SearchDelayRange = { min: number; max: number };
 export type SearchFetcher<T> = (query: string) => Promise<T[]>;
 
-export interface SearchBoxProps<T = any> {
+export interface SearchBoxProps<T = unknown> {
   open?: boolean;
   onFocus?: () => void;
   onClose?: () => void;
@@ -166,7 +166,7 @@ export interface SignaturePadProps {
 }
 
 /* ─── Animated Slider ──────────────────────────────────────────────────────── */
-export interface AnimatedSliderProps<T = any> {
+export interface AnimatedSliderProps<T = unknown> {
   items: T[];
   renderItem: (item: T, index: number) => React.ReactNode;
   visibleItems?: number;

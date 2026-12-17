@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Zooba Widget Test App</title>
+    <style>
+      body {
+        font-family: system-ui, -apple-system, sans-serif;
+        max-width: 720px;
+        margin: 4rem auto;
+        padding: 0 1.5rem;
+        line-height: 1.6;
+        color: #111827;
+        background: #f9fafb;
+      }
+      .card {
+        background: #ffffff;
+        border: 1px solid #e5e7eb;
+        border-radius: 16px;
+        padding: 1.5rem;
+        box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+      }
+      code {
+        background: #f3f4f6;
+        padding: 0.15rem 0.4rem;
+        border-radius: 6px;
+        font-size: 0.9em;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="card">
+      <h1>Zooba Widget Test Page</h1>
+      <p>
+        This standalone page tests the embedded Zooba AI chat widget loaded from
+        <code id="agent-src">__AGENT_ORIGIN__/agent.js</code>.
+      </p>
+      <p>
+        Look at the bottom-right corner to open and interact with the chat widget.
+      </p>
+      <p>
+        Test page with full content + widget:
+        <a href="/partner-program.html">/partner-program.html</a>
+      </p>
+    </div>
+
+    <script
+      src="__AGENT_ORIGIN__/agent.js"
+      data-api-key="zb_pub_288000d279a67ed16d9e032132a5d721f449f212acad7dbd36b46b7b70619f28"
+      data-position="bottom-right"
+      async
+    ></script>
+  </body>
+</html>

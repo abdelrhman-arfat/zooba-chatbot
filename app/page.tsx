@@ -1,5 +1,5 @@
-import { AgentChat } from "@/components/application/agent-chat/agent-chat";
+import { redirect } from "next/navigation";
 
 export default function HomePage() {
-  return <AgentChat />;
+  redirect("/dashboard");
 }

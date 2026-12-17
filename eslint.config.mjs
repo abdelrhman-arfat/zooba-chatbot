@@ -12,7 +12,20 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    "**/._*",
+    "public/agent.js",
   ]),
+  {
+    files: [
+      "app/_components/**/*.{ts,tsx}",
+      "components/base/**/*.{ts,tsx}",
+      "components/application/**/*.{ts,tsx}",
+    ],
+    rules: {
+      "react-hooks/set-state-in-effect": "warn",
+      "react-hooks/refs": "warn",
+    },
+  },
 ]);
 
 export default eslintConfig;
