@@ -1,0 +1,105 @@
+
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "abdelrhman-arfat",
+  "homepage": "https://example.com",
+  "items": [
+    {
+      "name": "skeleton",
+      "type": "registry:block",
+      "title": "Skeleton Components",
+      "description": "Reusable skeleton loading components",
+      "files": [
+        {
+          "path": "app/_components/ui/skeleton/Skeleton.tsx",
+          "type": "registry:component",
+          "target": "@components/ui/skeleton/Skeleton.tsx"
+        },
+        {
+          "path": "app/_components/ui/skeleton/SkeletonCard.tsx",
+          "type": "registry:component",
+          "target": "@components/ui/skeleton/SkeletonCard.tsx"
+        },
+        {
+          "path": "app/_components/ui/skeleton/SkeletonText.tsx",
+          "type": "registry:component",
+          "target": "@components/ui/skeleton/SkeletonText.tsx"
+        },
+        {
+          "path": "app/_components/ui/skeleton/SkeletonGroup.tsx",
+          "type": "registry:component",
+          "target": "@components/ui/skeleton/SkeletonGroup.tsx"
+        },
+        {
+          "path": "app/_components/ui/skeleton/SkeletonMenuItem.tsx",
+          "type": "registry:component",
+          "target": "@components/ui/skeleton/SkeletonMenuItem.tsx"
+        },
+        {
+          "path": "app/_components/ui/skeleton/SkeletonPreviewCard.tsx",
+          "type": "registry:component",
+          "target": "@components/ui/skeleton/SkeletonPreviewCard.tsx"
+        },
+        {
+          "path": "app/_components/ui/skeleton/skeleton.context.ts",
+          "type": "registry:component",
+          "target": "@components/ui/skeleton/skeleton.context.ts"
+        },
+        {
+          "path": "app/_components/ui/skeleton/index.ts",
+          "type": "registry:component",
+          "target": "@components/ui/skeleton/index.ts"
+        }
+      ]
+    },
+    {
+      "name": "infinite-menu",
+      "type": "registry:component",
+      "title": "InfiniteMenu",
+      "description": "Async, paginated dropdown menu with debounced search, keyboard navigation and skeleton loading states",
+      "registryDependencies": ["abdelrhman-arfat/skeleton"],
+      "dependencies": ["motion", "next-intl", "lucide-react"],
+      "files": [
+        {
+          "path": "app/_components/ui/menu/InfiniteMenu.tsx",
+          "type": "registry:component",
+          "target": "@components/ui/menu/InfiniteMenu.tsx"
+        },
+        {
+          "path": "app/_components/ui/menu/ItemPreviewCard.tsx",
+          "type": "registry:component",
+          "target": "@components/ui/menu/ItemPreviewCard.tsx"
+        },
+        {
+          "path": "app/_components/ui/menu/index.ts",
+          "type": "registry:component",
+          "target": "@components/ui/menu/index.ts"
+        },
+        {
+          "path": "app/@types/ui/infinite-menu.types.ts",
+          "type": "registry:component",
+          "target": "@components/ui/menu/infinite-menu.types.ts"
+        }
+      ]
+    },
+    {
+      "name": "signature-pad",
+      "type": "registry:component",
+      "title": "SignaturePad",
+      "description": "Pointer-based canvas signature pad that emits a PNG data URL",
+      "dependencies": ["next-intl"],
+      "files": [
+        {
+          "path": "app/_components/ui/signature-pad/SignaturePad.tsx",
+          "type": "registry:component",
+          "target": "@components/ui/signature-pad/SignaturePad.tsx"
+        },
+        {
+          "path": "app/_components/ui/signature-pad/index.ts",
+          "type": "registry:component",
+          "target": "@components/ui/signature-pad/index.ts"
+        }
+      ]
+    }
+  ]
+}

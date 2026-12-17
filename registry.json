@@ -1,0 +1,265 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "abdelrhman-arfat",
+  "homepage": "https://example.com",
+  "items": [
+    {
+      "name": "skeleton",
+      "type": "registry:block",
+      "title": "Skeleton Components",
+      "description": "Reusable skeleton loading components",
+      "files": [
+        {
+          "path": "app/_components/ui/skeleton/Skeleton.tsx",
+          "type": "registry:component",
+          "target": "@components/ui/skeleton/Skeleton.tsx"
+        },
+        {
+          "path": "app/_components/ui/skeleton/SkeletonCard.tsx",
+          "type": "registry:component",
+          "target": "@components/ui/skeleton/SkeletonCard.tsx"
+        },
+        {
+          "path": "app/_components/ui/skeleton/SkeletonText.tsx",
+          "type": "registry:component",
+          "target": "@components/ui/skeleton/SkeletonText.tsx"
+        },
+        {
+          "path": "app/_components/ui/skeleton/SkeletonGroup.tsx",
+          "type": "registry:component",
+          "target": "@components/ui/skeleton/SkeletonGroup.tsx"
+        },
+        {
+          "path": "app/_components/ui/skeleton/SkeletonMenuItem.tsx",
+          "type": "registry:component",
+          "target": "@components/ui/skeleton/SkeletonMenuItem.tsx"
+        },
+        {
+          "path": "app/_components/ui/skeleton/SkeletonPreviewCard.tsx",
+          "type": "registry:component",
+          "target": "@components/ui/skeleton/SkeletonPreviewCard.tsx"
+        },
+        {
+          "path": "app/_components/ui/skeleton/skeleton.context.ts",
+          "type": "registry:component",
+          "target": "@components/ui/skeleton/skeleton.context.ts"
+        },
+        {
+          "path": "app/_components/ui/skeleton/index.ts",
+          "type": "registry:component",
+          "target": "@components/ui/skeleton/index.ts"
+        }
+      ]
+    },
+    {
+      "name": "infinite-menu",
+      "type": "registry:component",
+      "title": "InfiniteMenu",
+      "description": "Async, paginated dropdown menu with debounced search, keyboard navigation and skeleton loading states",
+      "registryDependencies": ["abdelrhman-arfat/skeleton"],
+      "dependencies": ["motion", "next-intl", "lucide-react"],
+      "files": [
+        {
+          "path": "app/_components/ui/menu/InfiniteMenu.tsx",
+          "type": "registry:component",
+          "target": "@components/ui/menu/InfiniteMenu.tsx"
+        },
+        {
+          "path": "app/_components/ui/menu/ItemPreviewCard.tsx",
+          "type": "registry:component",
+          "target": "@components/ui/menu/ItemPreviewCard.tsx"
+        },
+        {
+          "path": "app/_components/ui/menu/index.ts",
+          "type": "registry:component",
+          "target": "@components/ui/menu/index.ts"
+        },
+        {
+          "path": "app/@types/ui/infinite-menu.types.ts",
+          "type": "registry:component",
+          "target": "@components/ui/menu/infinite-menu.types.ts"
+        }
+      ]
+    },
+    {
+      "name": "signature-pad",
+      "type": "registry:component",
+      "title": "SignaturePad",
+      "description": "Pointer-based canvas signature pad that emits a PNG data URL",
+      "dependencies": ["next-intl"],
+      "files": [
+        {
+          "path": "app/_components/ui/signature-pad/SignaturePad.tsx",
+          "type": "registry:component",
+          "target": "@components/ui/signature-pad/SignaturePad.tsx"
+        },
+        {
+          "path": "app/_components/ui/signature-pad/index.ts",
+          "type": "registry:component",
+          "target": "@components/ui/signature-pad/index.ts"
+        }
+      ]
+    },
+    {
+      "name": "pagination",
+      "type": "registry:component",
+      "title": "Pagination",
+      "description": "Accessible pagination component supporting standard and Laravel-style API pagination formats",
+      "dependencies": ["next-intl", "lucide-react"],
+      "files": [
+        {
+          "path": "app/_components/ui/pagination/Pagination.tsx",
+          "type": "registry:component",
+          "target": "@components/ui/pagination/Pagination.tsx"
+        },
+        {
+          "path": "app/@types/ui/pagination.types.ts",
+          "type": "registry:component",
+          "target": "@components/ui/pagination/pagination.types.ts"
+        }
+      ]
+    },
+    {
+      "name": "search-box",
+      "type": "registry:component",
+      "title": "SearchBox",
+      "description": "Reusable dummy/typeahead search box with debounced latency and skeleton loading",
+      "registryDependencies": ["abdelrhman-arfat/skeleton"],
+      "dependencies": ["motion", "lucide-react"],
+      "files": [
+        {
+          "path": "app/_components/ui/search/SearchBox.tsx",
+          "type": "registry:component",
+          "target": "@components/ui/search/SearchBox.tsx"
+        },
+        {
+          "path": "app/_components/ui/search/index.ts",
+          "type": "registry:component",
+          "target": "@components/ui/search/index.ts"
+        }
+      ]
+    },
+    {
+      "name": "category-mega-menu",
+      "type": "registry:component",
+      "title": "CategoryMegaMenu",
+      "description": "Multi-column category mega menu navigation with animated underline and blurry backdrop overlay",
+      "dependencies": ["motion", "next-intl", "lucide-react"],
+      "files": [
+        {
+          "path": "app/_components/ui/categories/CategoryMegaMenu.tsx",
+          "type": "registry:component",
+          "target": "@components/ui/categories/CategoryMegaMenu.tsx"
+        },
+        {
+          "path": "app/_components/ui/categories/index.ts",
+          "type": "registry:component",
+          "target": "@components/ui/categories/index.ts"
+        }
+      ]
+    },
+    {
+      "name": "currency",
+      "type": "registry:component",
+      "title": "Currency",
+      "description": "Official SAMA 2025 Saudi Riyal symbol and multi-currency formatter",
+      "dependencies": ["next-intl"],
+      "files": [
+        {
+          "path": "app/_components/ui/currency/Currency.tsx",
+          "type": "registry:component",
+          "target": "@components/ui/currency/Currency.tsx"
+        },
+        {
+          "path": "app/_components/ui/currency/index.ts",
+          "type": "registry:component",
+          "target": "@components/ui/currency/index.ts"
+        }
+      ]
+    },
+    {
+      "name": "language-switcher",
+      "type": "registry:component",
+      "title": "LanguageSwitcher",
+      "description": "Animated dropdown language switcher with next-intl cookie persistence",
+      "dependencies": ["motion", "next-intl", "lucide-react"],
+      "files": [
+        {
+          "path": "app/_components/ui/language-switcher/LanguageSwitcher.tsx",
+          "type": "registry:component",
+          "target": "@components/ui/language-switcher/LanguageSwitcher.tsx"
+        },
+        {
+          "path": "app/_components/ui/language-switcher/index.ts",
+          "type": "registry:component",
+          "target": "@components/ui/language-switcher/index.ts"
+        }
+      ]
+    },
+    {
+      "name": "animated-slider",
+      "type": "registry:component",
+      "title": "AnimatedSlider",
+      "description": "Motion-driven carousel slider with pagination and autoplay",
+      "dependencies": ["motion"],
+      "files": [
+        {
+          "path": "app/_components/ui/sliders/AnimatedSlider.tsx",
+          "type": "registry:component",
+          "target": "@components/ui/sliders/AnimatedSlider.tsx"
+        }
+      ]
+    },
+    {
+      "name": "scroll-area",
+      "type": "registry:component",
+      "title": "ScrollArea",
+      "description": "Horizontal snap-scroll container with smooth navigation buttons",
+      "dependencies": ["motion", "lucide-react"],
+      "files": [
+        {
+          "path": "app/_components/ui/scroll/ScrollArea.tsx",
+          "type": "registry:component",
+          "target": "@components/ui/scroll/ScrollArea.tsx"
+        },
+        {
+          "path": "app/_components/ui/scroll/SmothScroll.tsx",
+          "type": "registry:component",
+          "target": "@components/ui/scroll/SmothScroll.tsx"
+        }
+      ]
+    },
+    {
+      "name": "responsive-images",
+      "type": "registry:component",
+      "title": "ResponsiveImage & SafeImage",
+      "description": "Resilient Next.js image wrappers with fallback error UI and responsive picture tags",
+      "dependencies": ["lucide-react"],
+      "files": [
+        {
+          "path": "app/_components/ui/images/SafeImage.tsx",
+          "type": "registry:component",
+          "target": "@components/ui/images/SafeImage.tsx"
+        },
+        {
+          "path": "app/_components/ui/images/ResponsiveImage.tsx",
+          "type": "registry:component",
+          "target": "@components/ui/images/ResponsiveImage.tsx"
+        }
+      ]
+    },
+    {
+      "name": "form-button",
+      "type": "registry:component",
+      "title": "FormButton",
+      "description": "Form button with loading spinner and disabled state integration",
+      "files": [
+        {
+          "path": "app/_components/ui/FormButton.tsx",
+          "type": "registry:component",
+          "target": "@components/ui/FormButton.tsx"
+        }
+      ]
+    }
+  ]
+}
